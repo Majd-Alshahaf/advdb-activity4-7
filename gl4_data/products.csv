@@ -1,0 +1,21 @@
+product_code,product_name,category,supplier,unit_cost,list_price
+P-001,Apples 1 kg,Produce,Foothills Supply,13.27,17.04
+P-002,Bananas,Produce,Bow Valley Foods,6.31,8.21
+P-003,Carrots 2 lb,Produce,Rocky View Distributors,10.89,14.77
+P-004,Spinach,Produce,Foothills Supply,18.0,30.69
+P-005,Avocados,Produce,Foothills Supply,16.19,23.79
+P-006,Milk 2 L,Dairy,Foothills Supply,1.74,2.88
+P-007,Cheddar 400 g,Dairy,Foothills Supply,6.05,10.09
+P-008,Yogurt 650 g,Dairy,Chinook Wholesale,9.72,17.22
+P-009,Butter 454 g,Dairy,Foothills Supply,4.33,6.88
+P-010,Sourdough loaf,Bakery,Rocky View Distributors,2.08,3.08
+P-011,Bagels 6,Bakery,Foothills Supply,9.54,14.52
+P-012,Croissants 4,Bakery,Bow Valley Foods,1.95,2.6
+P-013,Rice 2 kg,Pantry,Bow Valley Foods,5.96,9.23
+P-014,Pasta 900 g,Pantry,Rocky View Distributors,7.46,9.55
+P-015,Olive oil 1 L,Pantry,Foothills Supply,10.3,14.33
+P-016,Coffee 340 g,Pantry,Bow Valley Foods,6.89,9.06
+P-017,Oats 1 kg,Pantry,Foothills Supply,5.89,10.52
+P-018,Dish soap,Household,Foothills Supply,11.84,18.0
+P-019,Paper towels 6,Household,Chinook Wholesale,6.96,9.1
+P-020,Laundry pods 30,Household,Rocky View Distributors,13.61,18.08

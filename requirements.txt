@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+psycopg[binary]
+plotly
+python-dotenv
+jupyter
+kaleido
